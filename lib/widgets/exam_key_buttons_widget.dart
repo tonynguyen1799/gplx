@@ -36,7 +36,7 @@ class ExamKeyButtonsWidget extends StatelessWidget {
               Builder(
                 builder: (_) {
                   final idx = i;
-                  final enabled = !lockAnswer && quiz.answers.length > idx;
+                  final enabled = !lockAnswer && (quiz.answers?.length ?? 0) > idx;
                   return ExamKeyButton(
                     notPressedAssetPath: 'assets/images/key_not_pressed.png',
                     pressedAssetPath: 'assets/images/key_pressed.png',

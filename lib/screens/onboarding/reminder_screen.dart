@@ -161,6 +161,7 @@ class _ReminderScreenState extends ConsumerState<ReminderScreen> {
             const Spacer(),
             SizedBox(
               width: double.infinity,
+              height: NAVIGATION_HEIGHT,
               child: TextButton(
                 onPressed: _onNext,
                 style: TextButton.styleFrom(

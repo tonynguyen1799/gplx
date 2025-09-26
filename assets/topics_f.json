@@ -1,5 +1,26 @@
 [
-  {"id": "f-fatal", "name": "Câu hỏi điểm liệt", "description": "Các câu hỏi điểm liệt bắt buộc phải đúng.", "icon": "warning_amber_rounded", "color": "0xFFFF5252"},
-  {"id": "f-t1", "name": "Biển báo", "description": "Các câu hỏi về biển báo giao thông.", "icon": "traffic_rounded", "color": "0xFF1976D2"},
-  {"id": "f-t2", "name": "Quy tắc giao thông", "description": "Các câu hỏi về quy tắc giao thông đường bộ.", "icon": "rule_rounded", "color": "0xFFFFA000"}
-] 
+  {
+    "id": "f-t1",
+    "name": "Giao thông trong đô thị"
+  },
+  {
+    "id": "f-t2",
+    "name": "Giao thông ngoài đô thị"
+  },
+  {
+    "id": "f-t3",
+    "name": "Giao thông trên cao tốc"
+  },
+  {
+    "id": "f-t4",
+    "name": "Giao thông trên đường núi"
+  },
+  {
+    "id": "f-t5",
+    "name": "Giao thông trên đường quốc lộ"
+  },
+  {
+    "id": "f-t6",
+    "name": "Tai nạn giao thông thực tế"
+  }
+]

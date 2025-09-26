@@ -61,7 +61,13 @@ class _SplashScreenState extends ConsumerState<SplashScreen> {
         if (completed) {
             context.go('/main', extra: {'initialIndex': MainNav.TAB_HOME});
         } else {
-          context.go(RouteConstants.ROUTE_ONBOARDING_GET_STARTED);
+          // Set default license type if not already set
+          final currentLicenseType = await getLicenseType();
+          if (currentLicenseType == null) {
+            final defaultLicenseType = licenseTypes.firstWhere((lt) => lt.isDefault, orElse: () => licenseTypes.first);
+            await setLicenseType(defaultLicenseType.code);
+          }
+          context.go(RouteConstants.ROUTE_ONBOARDING_REMINDER);
         }
       }
     } catch (e) {

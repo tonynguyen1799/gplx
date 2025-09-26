@@ -80,22 +80,6 @@ class ShortcutsPanel extends StatelessWidget {
         },
       ),
       ShortcutWidget(
-        title: 'Biển báo',
-        icon: Icons.signpost,
-        color: Colors.indigo.shade400,
-        onTap: () {
-          context.push(RouteConstants.ROUTE_TRAFFIC_SIGNS);
-        },
-      ),
-      ShortcutWidget(
-        title: 'Sa hình',
-        icon: Icons.map,
-        color: Colors.teal.shade400,
-        onTap: () {
-          context.push(RouteConstants.ROUTE_ROAD_DIAGRAM);
-        },
-      ),
-      ShortcutWidget(
         title: 'Mẹo',
         icon: Icons.tips_and_updates,
         color: Colors.orange.shade400,
@@ -132,14 +116,14 @@ class ShortcutsPanel extends StatelessWidget {
           children: [
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: shortcuts.sublist(0, 4)
+              children: shortcuts.sublist(0, 3)
                   .map((widget) => Expanded(child: widget))
                   .toList(),
             ),
             const SizedBox(height: ShortcutsPanel.subSectionSpacing),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: shortcuts.sublist(4, 8)
+              children: shortcuts.sublist(3, 6)
                   .map((widget) => Expanded(child: widget))
                   .toList(),
             ),

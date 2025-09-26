@@ -84,12 +84,13 @@ class AnswerOptions extends StatelessWidget {
                     ),
                   ],
                   const SizedBox(height: SUB_SECTION_SPACING),
-                  Text(
-                    'Đáp án đúng: số  ${quiz.correctIndex + 1}',
-                    style: theme.textTheme.bodyMedium?.copyWith(
-                      fontWeight: FontWeight.w600,
+                  if (quiz.correctIndex != null)
+                    Text(
+                      'Đáp án đúng: số  ${quiz.correctIndex! + 1}',
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
-                  ),
                   const SizedBox(height: SUB_SECTION_SPACING),
                   Text(
                     quiz.explanation!,
@@ -153,9 +154,13 @@ class AnswerOptions extends StatelessWidget {
   }
 
   Widget _buildAnswerOptions(ThemeData theme) {
+    if (quiz.answers == null || quiz.answers!.isEmpty) {
+      return const SizedBox.shrink();
+    }
+
     return Column(
       children: [
-        for (int i = 0; i < quiz.answers.length; i++)
+        for (int i = 0; i < quiz.answers!.length; i++)
           InkWell(
             onTap: (onSelect == null || lockAnswer) ? null : () => onSelect!(i),
             child: Container(
@@ -170,7 +175,7 @@ class AnswerOptions extends StatelessWidget {
                   const SizedBox(width: SUB_SECTION_SPACING),
                   Expanded(
                     child: Text(
-                      '${i + 1}. ${quiz.answers[i]}',
+                      '${i + 1}. ${quiz.answers![i]}',
                       style: theme.textTheme.bodyLarge?.copyWith(
                         fontWeight: FontWeight.w600,
                       ),

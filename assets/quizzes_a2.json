@@ -2,27 +2,27 @@
   {
     "id": "a2-q1",
     "licenseTypeCode": "A2",
-    "topicIds": ["a2-fatal", "a2-t2"],
-    "text": "Biển nào là biển báo nguy hiểm?",
-    "answers": ["Biển 1", "Biển 2", "Cả hai", "Không biển nào"],
-    "correctIndex": 2,
-    "imageUrl": null,
-    "isDifficult": false,
-    "title": "Câu 1",
+    "topicIds": ["a2-t1"],
     "index": 1,
-    "explanation": "Cả hai biển đều là biển báo nguy hiểm."
+    "isDifficult": true,
+    "videoUrl": "https://trungtamgdnnlaixesaigon.edu.vn/wp-content/plugins/mo-phong-120-tinh-huong/videos/1.mp4",
+    "title": "Người đi bộ sang đường bị khuất sau xe tải",
+    "totalTime": 21.3,
+    "spaceBegin": 10.427,
+    "spaceEnd": 13.140,
+    "explanation": "Nhấn phím cách trên bàn phím khi thấy người đi bộ đầu tiên xuất hiện hẳn sau thùng xe tải. Hoặc đầu xe bánh trước của xe màu xanh đỗ bên phải đường"
   },
   {
-    "id": "a2-q2",
+    "id": "a2-q9",
     "licenseTypeCode": "A2",
-    "topicIds": ["a2-t2"],
-    "text": "Xe nào được ưu tiên?",
-    "answers": ["Xe cứu thương", "Xe tải", "Xe buýt", "Xe khách"],
-    "correctIndex": 0,
-    "imageUrl": null,
+    "topicIds": ["a2-t1"],
+    "index": 9,
     "isDifficult": true,
-    "title": "Câu 2",
-    "index": 2,
-    "explanation": "Xe cứu thương được ưu tiên."
+    "videoUrl": "https://trungtamgdnnlaixesaigon.edu.vn/wp-content/plugins/mo-phong-120-tinh-huong/videos/9.mp4",
+    "title": "Xe ô tô làn đường đối diện lấn làn vượt xe tải đang dừng đỗ tại khu vực đông đúc",
+    "totalTime": 17.8,
+    "spaceBegin": 8.241,
+    "spaceEnd": 10.980,
+    "explanation": "Nhấn phím cách khi xe taxi bắt đầu chuyển làn đè vạch tim đường"
   }
 ] 

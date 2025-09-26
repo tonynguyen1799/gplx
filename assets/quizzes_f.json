@@ -2,27 +2,27 @@
   {
     "id": "f-q1",
     "licenseTypeCode": "F",
-    "topicIds": ["f-fatal", "f-t2"],
-    "text": "Biển nào là biển báo dành cho xe kéo rơ-moóc?",
-    "answers": ["Biển 1", "Biển 2", "Cả hai", "Không biển nào"],
-    "correctIndex": 0,
-    "imageUrl": null,
-    "isDifficult": false,
-    "title": "Câu 1",
+    "topicIds": ["f-t1"],
     "index": 1,
-    "explanation": "Biển 1 là biển báo dành cho xe kéo rơ-moóc."
+    "isDifficult": true,
+    "videoUrl": "https://trungtamgdnnlaixesaigon.edu.vn/wp-content/plugins/mo-phong-120-tinh-huong/videos/1.mp4",
+    "title": "Người đi bộ sang đường bị khuất sau xe tải",
+    "totalTime": 21.3,
+    "spaceBegin": 10.427,
+    "spaceEnd": 13.140,
+    "explanation": "Nhấn phím cách trên bàn phím khi thấy người đi bộ đầu tiên xuất hiện hẳn sau thùng xe tải. Hoặc đầu xe bánh trước của xe màu xanh đỗ bên phải đường"
   },
   {
-    "id": "f-q2",
+    "id": "f-q9",
     "licenseTypeCode": "F",
-    "topicIds": ["f-t2"],
-    "text": "Xe kéo rơ-moóc phải nhường đường cho xe nào?",
-    "answers": ["Xe máy", "Xe tải", "Xe buýt", "Xe cứu thương"],
-    "correctIndex": 3,
-    "imageUrl": null,
+    "topicIds": ["f-t1"],
+    "index": 9,
     "isDifficult": true,
-    "title": "Câu 2",
-    "index": 2,
-    "explanation": "Xe kéo rơ-moóc phải nhường đường cho xe cứu thương."
+    "videoUrl": "https://trungtamgdnnlaixesaigon.edu.vn/wp-content/plugins/mo-phong-120-tinh-huong/videos/9.mp4",
+    "title": "Xe ô tô làn đường đối diện lấn làn vượt xe tải đang dừng đỗ tại khu vực đông đúc",
+    "totalTime": 17.8,
+    "spaceBegin": 8.241,
+    "spaceEnd": 10.980,
+    "explanation": "Nhấn phím cách khi xe taxi bắt đầu chuyển làn đè vạch tim đường"
   }
 ] 

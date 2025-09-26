@@ -52,7 +52,7 @@ class QuizShortcut extends StatelessWidget {
             children: [
               Expanded(
                 child: Text(
-                  quiz.text,
+                  quiz.text ?? quiz.title,
                   style: theme.textTheme.bodyMedium?.copyWith(
                     fontWeight: FontWeight.w600,
                     color: theme.textTheme.bodyMedium?.color?.withValues(alpha: 0.8),

@@ -94,6 +94,7 @@ class _GetStartedScreenState extends ConsumerState<GetStartedScreen> {
             ),
             SizedBox(
               width: double.infinity,
+              height: NAVIGATION_HEIGHT,
               child: TextButton(
                 style: TextButton.styleFrom(
                   backgroundColor: theme.NAVIGATION_FG,

@@ -40,13 +40,14 @@ class QuizContent extends StatelessWidget {
               licenseTypeCode: quiz.licenseTypeCode,
             ),
           ),
-          Text(
-            quiz.text,
-            style: theme.textTheme.bodyLarge?.copyWith(
-              fontWeight: FontWeight.w600,
-              // color: theme.textTheme.bodyLarge?.color?.withOpacity(0.8),
+          if (quiz.text != null)
+            Text(
+              quiz.text!,
+              style: theme.textTheme.bodyLarge?.copyWith(
+                fontWeight: FontWeight.w600,
+                // color: theme.textTheme.bodyLarge?.color?.withOpacity(0.8),
+              ),
             ),
-          ),
           if (quiz.imageUrl != null && quiz.imageUrl!.isNotEmpty) ...[
             const SizedBox(height: SECTION_SPACING),
             Image.asset('assets/images/quizzes/${quiz.imageUrl!}'),

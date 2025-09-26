@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:gplx_vn/screens/onboarding/get_started_screen.dart';
 import 'package:gplx_vn/screens/onboarding/reminder_screen.dart';
 import 'package:gplx_vn/screens/onboarding/splash_screen.dart';
 import 'package:gplx_vn/screens/quiz/quiz_screen.dart';
@@ -22,10 +21,6 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/',
       builder: (context, state) => const SplashScreen(),
-    ),
-    GoRoute(
-      path: '/onboarding/get-started',
-      builder: (context, state) => const GetStartedScreen(),
     ),
     GoRoute(
       path: '/onboarding/reminder',
